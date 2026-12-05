@@ -18,6 +18,8 @@ identrust.com
 intercom.io
 intercomcdn.com
 launchdarkly.com
+o207216.ingest.sentry.io
+o207216.ingest.us.sentry.io
 o33249.ingest.sentry.io
 o33249.ingest.us.sentry.io
 oaistatic.com
@@ -34,7 +36,9 @@ openaiassets.blob.core.windows.net
 openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 openaicom.imgix.net
 openaicomproductionae4b.blob.core.windows.net
+openaimerge.com
 production-openaicom-storage.azureedge.net
+searchgpt.com
 segment.io
 sentry.io
 sora.com
