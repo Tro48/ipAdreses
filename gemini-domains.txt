@@ -61,3 +61,5 @@ stitch.withgoogle.com
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 www.googleapis.com
+server_oauth.go
+printmode.go
