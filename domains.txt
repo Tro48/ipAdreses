@@ -1,5 +1,6 @@
 accounts.google.com
 ai.com
+ai.dev
 ai.google.dev
 ai.studio
 aicode.clients.google.com
@@ -13,6 +14,8 @@ alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
+alkalimakersuiteapplets.pa.clients.google.com
+alkalimakersuiteapplets.pa.clients6.google.com
 ant.dev
 anthropic.com
 anthropic.team
